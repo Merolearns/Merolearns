@@ -1,0 +1,29 @@
+# Hi, I'm Amr Mahmoud 👋
+### Data Analyst & AI Engineer — Irvine, CA
+
+I turn messy data into decisions. CS grad from Cal State Fullerton, previously a Data Analyst Intern at Order and Go, where I worked across data engineering, analytics, and BI with large-scale ordering and transaction data — data pipelines, cleaning and validation, analysis, and dashboards people actually used.
+
+**What I work with:** Python · SQL · Flask · pandas · scikit-learn · SQLite · Git · REST APIs · Google Gemini API
+
+### Certifications
+- **AWS Knowledge: Cloud Essentials** — Amazon Web Services (Oct 2026) · knowledge badge, assessment 96%
+- **AI Driven Development Lifecycle Foundations** — Amazon Web Services (Oct 2026) · knowledge badge, assessment 95%
+
+### Featured projects
+| Project | What it is |
+|---|---|
+| [docu-ask](https://github.com/Merolearns/docu-ask) | RAG-style Q&A over your own documents |
+| [churn-predictor](https://github.com/Merolearns/churn-predictor) | End-to-end ML: telecom churn from EDA and feature engineering to a prediction API |
+| [insightboard](https://github.com/Merolearns/insightboard) | Full-stack analytics dashboard — upload a CSV, profile it, build charts, save dashboards |
+| [sql-practice-db](https://github.com/Merolearns/sql-practice-db) | 40 progressive SQL queries on a sample company database |
+| [csv-doctor](https://github.com/Merolearns/csv-doctor) | Data-quality profiler and cleaner for messy CSVs |
+| [neon-drift](https://github.com/Merolearns/neon-drift) | Neon arcade shooter in pygame — art and audio generated in code |
+
+### Currently
+- Open to data analyst, data engineer, and AI engineer roles
+- Building in public — everything here is written and tested by hand
+
+📫 **Get in touch:** [LinkedIn](https://www.linkedin.com/in/amr-mahmoud-804a70330) · Merojob11103@gmail.com
+
+---
+*If a project looks interesting, check its README — each one documents what it does, how to run it, and what I'd improve next.*
