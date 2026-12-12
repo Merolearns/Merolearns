@@ -1,6 +1,8 @@
 # Hi, I'm Amr Mahmoud 👋
 ### Data Analyst & AI Engineer — Irvine, CA
 
+🌐 **Portfolio:** [merolearns.github.io](https://merolearns.github.io) — projects, experience, certifications, and resume
+
 I turn messy data into decisions. CS grad from Cal State Fullerton, previously a Data Analyst Intern at Order and Go, where I worked across data engineering, analytics, and BI with large-scale ordering and transaction data — data pipelines, cleaning and validation, analysis, and dashboards people actually used.
 
 **What I work with:** Python · SQL · Flask · pandas · scikit-learn · SQLite · Git · REST APIs · Google Gemini API
